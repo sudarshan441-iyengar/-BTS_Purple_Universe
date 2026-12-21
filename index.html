@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTS Purple Radio 💜</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.20)),
+        url("images/bts-seven.jpg.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+        .player-container {
+    width: 380px;
+    max-width: 90%;
+    padding: 10px;
+
+    background: rgba(20, 30, 30, 0.65);
+    backdrop-filter: blur(8px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+
+    transform: translateY(150px);
+}
+        .player-container iframe {
+            display: block;
+            width: 100%;
+            height: 352px;
+            border: none;
+            border-radius: 12px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                background-attachment: scroll;
+                background-position: center center;
+            }
+
+            .player-container {
+                width: 100%;
+                max-width: 360px;
+            }
+
+            .player-container iframe {
+                height: 352px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="player-container">
+
+        <!-- Replace this with your existing Spotify embed URL -->
+        <iframe
+            src="https://open.spotify.com/embed/playlist/7juISEV8erbOfkcpcnRTc4?utm_source=generator&si=ad7d884f3f854e93"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy">
+        </iframe>
+
+    </div>
+
+</body>
+</html>
